@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Computor Lord - Leading TradeNet Software Provider with 20+ years experience. Comprehensive Singapore Customs permit declarations: Air, Sea, Truck freight, Duty & GST, Strategic Goods, and all Certificate of Origin types."/>
+    <meta name="keywords" content="TradeNet, iTradeConnect, Singapore Customs Permit, Air Freight, Sea Freight, Truck Freight, Duty and GST Permit, Certificate of Origin, Strategic Goods Permit"/>
+    <title>Singapore Customs Permit Services | Computor Lord</title>
+    <!-- Google Fonts + Font Awesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f1f5f9;
+            color: #0f172a;
+            line-height: 1.5;
+        }
+
+        .modern-container {
+            width: 100%;
+            background: #ffffff;
+            box-shadow: 0 25px 50px -12px rgba(0,0,0,0.15);
+        }
+
+        /* ========== TOP BAR ========== */
+        .top-bar {
+            background: #0f172a;
+            color: #e2e8f0;
+            padding: 0.6rem 2.5rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.8rem;
+            gap: 1rem;
+            letter-spacing: 0.3px;
+        }
+        .top-contact span {
+            margin-right: 1.5rem;
+            font-weight: 500;
+        }
+        .top-contact i {
+            margin-right: 6px;
+            color: #3b82f6;
+        }
+        .top-actions a {
+            color: #cbd5e1;
+            text-decoration: none;
+            margin-left: 1.3rem;
+            transition: 0.2s;
+            font-weight: 500;
+        }
+        .top-actions a:hover {
+            color: #60a5fa;
+        }
+        @media (max-width: 780px) {
+            .top-bar { flex-direction: column; text-align: center; padding: 0.8rem; }
+            .top-contact span { display: inline-block; margin: 0 0.5rem; }
+        }
+
+        /* ========== MAIN NAVIGATION ========== */
+        .main-nav {
+            background: white;
+            padding: 0.7rem 2.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            border-bottom: 1px solid #e2e8f0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .logo-area img {
+            max-height: 52px;
+            width: auto;
+        }
+        .nav-links {
+            display: flex;
+            gap: 1.8rem;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+        .nav-links a {
+            text-decoration: none;
+            font-weight: 600;
+            color: #1e293b;
+            font-size: 0.9rem;
+            transition: 0.2s;
+            padding: 0.4rem 0;
+            border-bottom: 2px solid transparent;
+        }
+        .nav-links a:hover, .nav-links a.active {
+            color: #2563eb;
+            border-bottom-color: #2563eb;
+        }
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropbtn {
+            background: none;
+            border: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            cursor: pointer;
+            font-family: 'Inter', sans-serif;
+            color: #1e293b;
+            padding: 0.4rem 0;
+        }
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background: white;
+            min-width: 210px;
+            box-shadow: 0 20px 30px -10px rgba(0,0,0,0.1);
+            border-radius: 18px;
+            z-index: 1;
+            padding: 0.6rem 0;
+            top: 34px;
+        }
+        .dropdown-content a {
+            display: block;
+            padding: 0.5rem 1.3rem;
+            font-weight: 500;
+            border: none;
+        }
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+        .menu-toggle {
+            display: none;
+            font-size: 1.6rem;
+            cursor: pointer;
+        }
+        @media (max-width: 950px) {
+            .nav-links { display: none; width: 100%; flex-direction: column; gap: 0.8rem; margin-top: 1rem; }
+            .nav-links.show { display: flex; background: white; padding: 1rem 0; }
+            .menu-toggle { display: block; }
+            .dropdown-content { position: static; box-shadow: none; padding-left: 1rem; background: #f8fafc; border-radius: 16px; margin-top: 5px; }
+        }
+
+        /* ========== PAGE HEADER ========== */
+        .page-header {
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+            padding: 3rem 2.5rem;
+            color: white;
+            text-align: center;
+        }
+        .page-header h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            margin-bottom: 0.5rem;
+        }
+        .page-header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            max-width: 750px;
+            margin: 0 auto;
+        }
+
+        /* ========== PERMIT SHOWCASE ========== */
+        .permit-wrapper {
+            padding: 3rem 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        .section-title {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin: 2rem 0 1.2rem 0;
+            border-left: 6px solid #2563eb;
+            padding-left: 1rem;
+            color: #0f172a;
+        }
+        .section-title:first-of-type {
+            margin-top: 0;
+        }
+        
+        /* NEW: 3-COLUMN ROW for Air, Sea, Truck freight sections */
+        .freight-row {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .freight-column {
+            background: #ffffff;
+            border-radius: 28px;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.05);
+            border: 1px solid #eef2ff;
+            overflow: hidden;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .freight-column:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 24px 40px -12px rgba(0,0,0,0.12);
+        }
+        .freight-header {
+            background: linear-gradient(120deg, #f8fafc 0%, #ffffff 100%);
+            padding: 1.4rem 1.5rem;
+            border-bottom: 2px solid #e2e8f0;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .freight-header i {
+            font-size: 2rem;
+            color: #2563eb;
+        }
+        .freight-header h2 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #0f172a;
+            margin: 0;
+        }
+        .permit-list-compact {
+            padding: 0.8rem 1.5rem 1.5rem 1.5rem;
+        }
+        .permit-type {
+            margin-bottom: 1.4rem;
+            border-bottom: 1px solid #f1f5f9;
+            padding-bottom: 0.8rem;
+        }
+        .permit-type h3 {
+            font-size: 1rem;
+            font-weight: 700;
+            color: #1e40af;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 8px;
+        }
+        .permit-type h3 i {
+            font-size: 0.9rem;
+            color: #3b82f6;
+        }
+        .permit-type ul {
+            list-style: none;
+            padding-left: 1.5rem;
+        }
+        .permit-type ul li {
+            font-size: 0.85rem;
+            padding: 0.3rem 0;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #334155;
+        }
+        .permit-type ul li i {
+            font-size: 0.7rem;
+            color: #3b82f6;
+            width: 16px;
+        }
+        
+        /* responsive: stack on mobile */
+        @media (max-width: 950px) {
+            .freight-row {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+        }
+        
+        /* other existing styles */
+        .co-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 1rem;
+            background: #f9fafc;
+            border-radius: 28px;
+            padding: 1.8rem;
+            margin-top: 1rem;
+        }
+        .co-item {
+            background: white;
+            padding: 0.7rem 1rem;
+            border-radius: 60px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+            border: 1px solid #e2e8f0;
+        }
+        .co-item i {
+            color: #2563eb;
+        }
+        .strategic-card {
+            background: linear-gradient(120deg, #f0f9ff 0%, #e6f0fa 100%);
+            border-radius: 24px;
+            padding: 1.6rem;
+            margin: 1.5rem 0;
+        }
+        .info-note {
+            background: #fefce8;
+            border-left: 5px solid #eab308;
+            padding: 1rem 1.4rem;
+            border-radius: 20px;
+            margin: 1.8rem 0;
+            font-size: 0.9rem;
+            color: #854d0e;
+        }
+        footer {
+            background: #0f172a;
+            color: #94a3b8;
+            padding: 2rem 2rem;
+            text-align: center;
+            border-top: 1px solid #1e293b;
+        }
+        footer a {
+            color: #cbd5e1;
+            text-decoration: none;
+        }
+        .footer-inner {
+            max-width: 1200px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 1rem;
+            font-size: 0.8rem;
+        }
+        .btn-home {
+            display: inline-block;
+            background: #2563eb;
+            color: white;
+            padding: 0.5rem 1.2rem;
+            border-radius: 40px;
+            text-decoration: none;
+            font-size: 0.8rem;
+            font-weight: 500;
+            margin-top: 1rem;
+        }
+        @media (max-width: 700px) {
+            .permit-wrapper { padding: 1.5rem; }
+            .page-header { padding: 2rem 1.2rem; }
+            .co-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+<div class="modern-container">
+    <!-- TOP BAR (First Bar) -->
+    <div class="top-bar">
+        <div class="top-contact">
+            <span><i class="fas fa-phone-alt"></i> +65 6222-3308</span>
+            <span><i class="fas fa-fax"></i> +65 6299-5506</span>
+            <span><i class="fas fa-envelope"></i> sales@clord.com</span>
+            <span><i class="fas fa-building"></i> Kitchener Complex #06-166</span>
+        </div>
+        <!-- <div class="top-actions">
+            <a href="#"><i class="fas fa-headset"></i> Support</a>
+            <a href="downloads.html"><i class="fas fa-download"></i> Downloads</a>
+        </div> -->
+    </div>
+
+    <!-- MAIN NAVIGATION MENU -->
+    <div class="main-nav">
+        <div class="logo-area">
+            <img src="images/clord.gif" alt="Computor Lord" onerror="this.src='https://placehold.co/160x50?text=Computor+Lord'">
+        </div>
+        <div class="menu-toggle" id="mobileMenuToggle">
+            <i class="fas fa-bars"></i>
+        </div>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <!-- <div class="dropdown">
+                <button class="dropbtn">Support <i class="fas fa-chevron-down"></i></button>
+                <div class="dropdown-content">
+                    <a href="highlight.html">Highlights</a>
+                    <a href="getserial.html">Get Activation Key</a>
+                    <a href="downloads.html">Downloads</a>
+                    <a href="forum/">Forum</a>
+                    <a href="technicalsupport.html">Technical Support</a>
+                </div>
+            </div> -->
+            <div class="dropdown">
+                <button class="dropbtn">Useful Links <i class="fas fa-chevron-down"></i></button>
+                <div class="dropdown-content">
+                    <a href="http://www.customs.gov.sg" target="_blank">Singapore Customs</a>
+                    <a href="https://www.enterprisesg.gov.sg/grow-your-business/go-global/international-agreements/free-trade-agreements" target="_blank">Singapore FTA</a>
+                    <a href="http://www.iesingapore.com" target="_blank">IE Singapore</a>
+                    <a href="http://www.ica.gov.sg" target="_blank">Immigration & Checkpoint</a>
+                    <a href="http://www.iras.gov.sg" target="_blank">Inland Revenue Authority</a>
+                    <a href="http://www.psa.com.sg" target="_blank">PSA Corporation</a>
+                    <a href="http://www.changiairport.com.sg" target="_blank">Changi Airport</a>
+                </div>
+            </div>
+            <a href="tradenetsw.html"  class="active">Services</a>
+            <!-- <div class="dropdown">
+                <button class="dropbtn">Products/Services <i class="fas fa-chevron-down"></i></button>
+                <div class="dropdown-content">
+                   
+                    <a href="tradenetsw.html">TradeNet Software</a>
+                </div>
+            </div> -->
+            <a href="contact.html">Contact Us</a>
+        </div>
+    </div>
+
+    <!-- HERO SECTION -->
+    <div class="page-header">
+        <h1>Singapore Customs Permit <span style="color:#90d0ff;">Declarations</span></h1>
+        <p>Comprehensive permit declaration solutions for Air, Sea, Truck Freight, Strategic Goods, Duty & GST, and all Certificates of Origin. Computor Lord — Your TradeNet® specialist since 1983.</p>
+    </div>
+
+    <!-- PERMIT CONTENT: Air, Sea, Truck Freight in 3 equal columns -->
+    <div class="permit-wrapper">
+        <!-- 3-COLUMN SPLIT for Air, Sea, Truck freight -->
+        <div class="freight-row">
+            
+            <!-- AIR FREIGHT COLUMN -->
+            <div class="freight-column">
+                <div class="freight-header">
+                    <i class="fas fa-plane-departure"></i>
+                    <h2>Air Freight</h2>
+                </div>
+                <div class="permit-list-compact">
+                    <div class="permit-type">
+                        <h3><i class="fas fa-file-export"></i> Air Export</h3>
+                        <ul><li><i class="fas fa-check-circle"></i> Export declarations</li><li><i class="fas fa-check-circle"></i> Customs clearance</li><li><i class="fas fa-check-circle"></i> TradeNet integration</li></ul>
+                    </div>
+                    <div class="permit-type">
+                        <h3><i class="fas fa-file-import"></i> Air Import</h3>
+                        <ul><li><i class="fas fa-check-circle"></i> Inward cargo permits</li><li><i class="fas fa-check-circle"></i> Fast processing</li><li><i class="fas fa-check-circle"></i> Duty/GST assessment</li></ul>
+                    </div>
+                    <div class="permit-type">
+                        <h3><i class="fas fa-exchange-alt"></i> Transshipment Permit</h3>
+                        <ul><li><i class="fas fa-check-circle"></i> Air transshipment declarations</li><li><i class="fas fa-check-circle"></i> No payment of duties</li><li><i class="fas fa-check-circle"></i> Strategic goods compliant</li></ul>
+                    </div>
+                    <div class="permit-type">
+                        <h3><i class="fas fa-coins"></i> Duty & GST Permit</h3>
+                        <ul><li><i class="fas fa-check-circle"></i> Mixed dutiable goods</li><li><i class="fas fa-check-circle"></i> Warehouse release</li><li><i class="fas fa-check-circle"></i> Short payment recovery</li></ul>
+                    </div>
+                    <div class="permit-type">
+                        <h3><i class="fas fa-passport"></i> Certificate of Origin</h3>
+                        <ul><li><i class="fas fa-check-circle"></i> Preferential & Ordinary CO</li><li><i class="fas fa-check-circle"></i> ATIGA, AANZFTA, ACFTA</li><li><i class="fas fa-check-circle"></i> Digital submission via CLORD</li></ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- SEA FREIGHT COLUMN -->
+            <div class="freight-column">
+                <div class="freight-header">
+                    <i class="fas fa-ship"></i>
+                    <h2>Sea Freight</h2>
+                </div>
+                <div class="permit-list-compact">
+                    <div class="permit-type">
+                        <h3><i class="fas fa-file-export"></i> Sea Export</h3>
+                        <ul><li><i class="fas fa-check-circle"></i> Ocean export permits</li><li><i class="fas fa-check-circle"></i> Port clearance</li><li><i class="fas fa-check-circle"></i> Manifest filing</li></ul>
+                    </div>
+                    <div class="permit-type">
+                        <h3><i class="fas fa-file-import"></i> Sea Import</h3>
+                        <ul><li><i class="fas fa-check-circle"></i> Import permit declaration</li><li><i class="fas fa-check-circle"></i> Duty/GST calculation</li><li><i class="fas fa-check-circle"></i> FTZ procedures</li></ul>
+                    </div>
+                    <div class="permit-type">
+                        <h3><i class="fas fa-exchange-alt"></i> Transshipment Permit</h3>
+                        <ul><li><i class="fas fa-check-circle"></i> Sea-to-sea transshipment</li><li><i class="fas fa-check-circle"></i> FTZ time compliance</li><li><i class="fas fa-check-circle"></i> Strategic Goods monitoring</li></ul>
+                    </div>
+                    <div class="permit-type">
+                        <h3><i class="fas fa-coins"></i> Duty & GST Permit</h3>
+                        <ul><li><i class="fas fa-check-circle"></i> Payment of duties / GST</li><li><i class="fas fa-check-circle"></i> Temporary import conversion</li><li><i class="fas fa-check-circle"></i> Place of receipt: SPNOSTK/RCNOSTK</li></ul>
+                    </div>
+                    <div class="permit-type">
+                        <h3><i class="fas fa-passport"></i> Certificate of Origin</h3>
+                        <ul><li><i class="fas fa-check-circle"></i> FTA preferential CO</li><li><i class="fas fa-check-circle"></i> USSFTA (textile goods)</li><li><i class="fas fa-check-circle"></i> GSP for Russia/Belarus/Kazakhstan</li></ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- TRUCK FREIGHT COLUMN (Land) -->
+            <div class="freight-column">
+                <div class="freight-header">
+                    <i class="fas fa-truck"></i>
+                    <h2>Truck Freight</h2>
+                </div>
+                <div class="permit-list-compact">
+                    <div class="permit-type">
+                        <h3><i class="fas fa-file-export"></i> Export Permits</h3>
+                        <ul><li><i class="fas fa-check-circle"></i> Cross-border declarations</li><li><i class="fas fa-check-circle"></i> Customs checkpoints</li><li><i class="fas fa-check-circle"></i> Fast clearance</li></ul>
+                    </div>
+                    <div class="permit-type">
+                        <h3><i class="fas fa-file-import"></i> Import Permits</h3>
+                        <ul><li><i class="fas fa-check-circle"></i> Land import permits</li><li><i class="fas fa-check-circle"></i> Duty & GST integration</li><li><i class="fas fa-check-circle"></i> Cargo tracking</li></ul>
+                    </div>
+                    <div class="permit-type">
+                        <h3><i class="fas fa-exchange-alt"></i> Transshipment Permit</h3>
+                        <ul><li><i class="fas fa-check-circle"></i> Truck-air / truck-sea</li><li><i class="fas fa-check-circle"></i> FTZ transshipment rules</li><li><i class="fas fa-check-circle"></i> Time-sensitive transit</li></ul>
+                    </div>
+                    <div class="permit-type">
+                        <h3><i class="fas fa-coins"></i> Duty & GST Permit</h3>
+                        <ul><li><i class="fas fa-check-circle"></i> Direct payment declarations</li><li><i class="fas fa-check-circle"></i> Warehousing scenarios</li><li><i class="fas fa-check-circle"></i> Recovery of short payment</li></ul>
+                    </div>
+                    <div class="permit-type">
+                        <h3><i class="fas fa-passport"></i> Certificate of Origin</h3>
+                        <ul><li><i class="fas fa-check-circle"></i> Origin verification for land</li><li><i class="fas fa-check-circle"></i> ASEAN & bilateral FTAs</li><li><i class="fas fa-check-circle"></i> Ordinary CO Scheme</li></ul>
+                    </div>
+                </div>
+            </div>
+        </div> <!-- end freight-row -->
+
+        <!-- SPECIAL PERMITS: DUTY & GST DETAILS + STRATEGIC GOODS -->
+        <div class="section-title"><i class="fas fa-gavel"></i> Special Permits & Regulatory</div>
+        
+        <!-- Duty & GST Permit detailed (from original content) -->
+        <div class="strategic-card">
+            <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;"><i class="fas fa-receipt" style="font-size: 2rem; color:#2563eb;"></i><h2 style="font-size: 1.6rem;">Duty & GST Permit Declaration</h2></div>
+            <p style="margin-top: 12px;">This declaration type accounts for the payment of duty and GST. Allows a mixture of dutiable and non-dutiable goods to be declared with <strong>at least one dutiable item</strong> declared.</p>
+            <ul style="margin: 1rem 0 0 1.2rem; display: flex; flex-direction: column; gap: 6px;">
+                <li><i class="fas fa-check-circle" style="color:#2563eb;"></i> Direct import of both dutiable and non-dutiable goods</li>
+                <li><i class="fas fa-check-circle" style="color:#2563eb;"></i> Release of dutiable goods stored in licensed warehouse</li>
+                <li><i class="fas fa-check-circle" style="color:#2563eb;"></i> Payment of duty & GST on goods previously imported under temporary import scheme</li>
+                <li><i class="fas fa-check-circle" style="color:#2563eb;"></i> Short payment of duty & GST — Place of receipt code: “SPNOSTK” or “SPSTK”</li>
+                <li><i class="fas fa-check-circle" style="color:#2563eb;"></i> Recovery of duty & GST — Place of receipt code: “RCNOSTK”</li>
+            </ul>
+        </div>
+
+        <!-- Strategic Goods Permit Section -->
+        <div class="info-note">
+            <i class="fas fa-shield-alt" style="margin-right: 8px;"></i> <strong>Strategic Goods Permit</strong> (prefixed XO or XP) is required for export, transhipment or transit of strategic goods and related technology. The transport mode by which goods first enter Singapore determines the applicable period to remain in the FTZ(s). Controlled items are listed under the Strategic Goods Control List (Australia Group, MTCR, NSG, Wassenaar Arrangement).
+        </div>
+
+        <!-- Certificate of Origin FULL LIST (matching content exactly) -->
+        <div class="section-title"><i class="fas fa-file-certificate"></i> Certificate of Origin (CO) – CLORD Declarations</div>
+        <p style="margin-bottom: 1rem;">CLORD helps to declare all types of Ordinary & Preferential Certificates of Origin. Our coverage includes major Free Trade Agreements:</p>
+        <div class="co-grid">
+            <div class="co-item"><i class="fas fa-stamp"></i> ATIGA (ASEAN)</div>
+            <div class="co-item"><i class="fas fa-stamp"></i> AANZFTA</div>
+            <div class="co-item"><i class="fas fa-stamp"></i> ACFTA (ASEAN-China)</div>
+            <div class="co-item"><i class="fas fa-stamp"></i> AHKFTA (ASEAN-HK)</div>
+            <div class="co-item"><i class="fas fa-stamp"></i> AJCEP (ASEAN-Japan)</div>
+            <div class="co-item"><i class="fas fa-stamp"></i> AKFTA (ASEAN-Korea)</div>
+            <div class="co-item"><i class="fas fa-stamp"></i> AIFTA (ASEAN-India)</div>
+            <div class="co-item"><i class="fas fa-stamp"></i> CSFTA (China-Singapore)</div>
+            <div class="co-item"><i class="fas fa-stamp"></i> GSFTA (Gulf Cooperation Council)</div>
+            <div class="co-item"><i class="fas fa-stamp"></i> ISCECA (India-Singapore)</div>
+            <div class="co-item"><i class="fas fa-stamp"></i> JSEPA (Japan-Singapore)</div>
+            <div class="co-item"><i class="fas fa-stamp"></i> KSFTA (Korea-Singapore)</div>
+            <div class="co-item"><i class="fas fa-stamp"></i> PeSFTA (Peru-Singapore)</div>
+            <div class="co-item"><i class="fas fa-stamp"></i> SJFTA (Singapore-Jordan)</div>
+            <div class="co-item"><i class="fas fa-stamp"></i> SLSFTA (Sri Lanka-Singapore)</div>
+            <div class="co-item"><i class="fas fa-stamp"></i> USSFTA – textile goods only</div>
+            <div class="co-item"><i class="fas fa-globe"></i> GSP (Russian Federation, Belarus, Kazakhstan)</div>
+            <div class="co-item"><i class="fas fa-file-signature"></i> Ordinary CO Scheme (OCO)</div>
+        </div>
+        
+        <!-- service expertise highlight -->
+        <div style="background: #f1f5fe; border-radius: 28px; padding: 1.8rem; margin-top: 2rem; text-align: center;">
+            <i class="fas fa-chalkboard-user" style="font-size: 2rem; color:#2563eb;"></i>
+            <h3 style="margin: 0.5rem 0;">20+ Years TradeNet® Expertise & Official Training Centre</h3>
+            <p>Computor Lord provides end-to-end permit declaration services — from Air, Sea, Truck to Strategic Goods and all CO types. <strong>iTradeConnect & iTC Mobile</strong> ensure seamless, secure, and compliant submissions to Singapore Customs.</p>
+            <a href="index.html" class="btn-home"><i class="fas fa-arrow-left"></i> Back to Home</a>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-inner">
+            <div>Copyright ©2005-2025 <a href='http://www.clord.com'>www.clord.com</a> All Rights Reserved | <a href='sitemap.xml'>Sitemap</a></div>
+            <div>Blk 809 French Road, Kitchener Complex #06-166 Tel: 6222-3308 Fax: 6299-5506 Email: <a href='mailto:sales@clord.com'>sales@clord.com</a></div>
+        </div>
+        <div style="margin-top:1rem; font-size:0.7rem;"><i class="fas fa-check-circle"></i> TradeNet® is a registered trademark. Singapore Customs Permit specialists — Trusted since 1983.</div>
+    </footer>
+</div>
+
+<script>
+    // Mobile menu toggle
+    const toggleBtn = document.getElementById('mobileMenuToggle');
+    const navLinks = document.getElementById('navLinks');
+    if(toggleBtn) {
+        toggleBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('show');
+        });
+    }
+</script>
+</body>
+</html>

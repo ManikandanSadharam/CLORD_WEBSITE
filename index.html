@@ -1,0 +1,607 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Computor Lord is a Leading Software and IT Training Company. Focus on TradeNet Software - iTradeConnect for Singapore Customs."/>
+    <meta name="keywords" content="TradeNet, PC Maintainence, IT Solution, Computer"/>
+    <title>Computor Lord ITC | TradeNet® Solutions Singapore</title>
+    <!-- Google Fonts + Font Awesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Swiper JS (Modern Slider) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f1f5f9;
+            color: #0f172a;
+            line-height: 1.5;
+        }
+
+        .modern-container {
+             width: 100%;
+    background: #ffffff;
+    box-shadow: 0 25px 50px -12px rgba(0,0,0,0.15);
+        }
+
+        /* ========== TOP BAR ========== */
+        .top-bar {
+            background: #0f172a;
+            color: #e2e8f0;
+            padding: 0.6rem 2.5rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.8rem;
+            gap: 1rem;
+            letter-spacing: 0.3px;
+        }
+        .top-contact span {
+            margin-right: 1.5rem;
+            font-weight: 500;
+        }
+        .top-contact i {
+            margin-right: 6px;
+            color: #3b82f6;
+        }
+        .top-actions a {
+            color: #cbd5e1;
+            text-decoration: none;
+            margin-left: 1.3rem;
+            transition: 0.2s;
+            font-weight: 500;
+        }
+        .top-actions a:hover {
+            color: #60a5fa;
+        }
+        @media (max-width: 780px) {
+            .top-bar { flex-direction: column; text-align: center; padding: 0.8rem; }
+            .top-contact span { display: inline-block; margin: 0 0.5rem; }
+        }
+
+        /* ========== MAIN NAVIGATION ========== */
+        .main-nav {
+            background: white;
+            padding: 0.7rem 2.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            border-bottom: 1px solid #e2e8f0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .logo-area img {
+            max-height: 52px;
+            width: auto;
+        }
+        .nav-links {
+            display: flex;
+            gap: 1.8rem;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+        .nav-links a {
+            text-decoration: none;
+            font-weight: 600;
+            color: #1e293b;
+            font-size: 0.9rem;
+            transition: 0.2s;
+            padding: 0.4rem 0;
+            border-bottom: 2px solid transparent;
+        }
+        .nav-links a:hover, .nav-links a.active {
+            color: #2563eb;
+            border-bottom-color: #2563eb;
+        }
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropbtn {
+            background: none;
+            border: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            cursor: pointer;
+            font-family: 'Inter', sans-serif;
+            color: #1e293b;
+            padding: 0.4rem 0;
+        }
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background: white;
+            min-width: 210px;
+            box-shadow: 0 20px 30px -10px rgba(0,0,0,0.1);
+            border-radius: 18px;
+            z-index: 1;
+            padding: 0.6rem 0;
+            top: 34px;
+        }
+        .dropdown-content a {
+            display: block;
+            padding: 0.5rem 1.3rem;
+            font-weight: 500;
+            border: none;
+        }
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+        .menu-toggle {
+            display: none;
+            font-size: 1.6rem;
+            cursor: pointer;
+        }
+        @media (max-width: 950px) {
+            .nav-links { display: none; width: 100%; flex-direction: column; gap: 0.8rem; margin-top: 1rem; }
+            .nav-links.show { display: flex; background: white; padding: 1rem 0; }
+            .menu-toggle { display: block; }
+            .dropdown-content { position: static; box-shadow: none; padding-left: 1rem; background: #f8fafc; border-radius: 16px; margin-top: 5px; }
+        }
+
+        /* ========== SLIDER (SWIPER) ========== */
+        .hero-slider {
+            margin: 0;
+        }
+        .swiper-slide {
+            background-size: cover;
+            background-position: center 30%;
+            min-height: 520px;
+            display: flex;
+            align-items: center;
+            position: relative;
+        }
+        .swiper-slide::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(97deg, rgba(0,0,0,0.78) 0%, rgba(0,0,0,0.35) 100%);
+        }
+        .slide-content {
+            position: relative;
+            z-index: 2;
+            max-width: 680px;
+            padding: 2rem 3rem;
+            color: white;
+        }
+        .slide-content h2 {
+            font-size: 2.3rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            letter-spacing: -0.3px;
+        }
+        .slide-content p {
+            font-size: 1rem;
+            opacity: 0.95;
+            margin-bottom: 1.6rem;
+        }
+        .btn-slide {
+            background: #2563eb;
+            display: inline-block;
+            padding: 0.7rem 1.8rem;
+            border-radius: 60px;
+            color: white;
+            font-weight: 600;
+            text-decoration: none;
+            transition: 0.2s;
+            font-size: 0.9rem;
+        }
+        .btn-slide:hover {
+            background: #1d4ed8;
+            transform: translateY(-2px);
+        }
+        @media (max-width: 700px) {
+            .slide-content h2 { font-size: 1.8rem; }
+            .slide-content { padding: 1.5rem; }
+        }
+
+        /* ========== 5-7 COLUMN GRID SPLIT (MODERN) ========== */
+        .grid-two-columns {
+            display: grid;
+            grid-template-columns: 5fr 7fr;  /* 5 left : 7 right */
+            gap: 2rem;
+            padding: 2.5rem 2rem;
+            background: #ffffff;
+        }
+        /* left side (5 cols) - main content area */
+        .left-col-5 {
+            overflow-x: auto;
+        }
+        /* right side (7 cols) - sidebar area */
+        .right-col-7 {
+            background: #fefefe;
+        }
+        @media (max-width: 900px) {
+            .grid-two-columns {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+                padding: 1.5rem;
+            }
+        }
+
+        /* ========== CARD & NOTICE STYLES (modern but preserving text) ========== */
+        .notice-card {
+            background: #ffffff;
+            border-radius: 24px;
+            padding: 1.4rem 1.6rem;
+            margin-bottom: 1.5rem;
+            border: 1px solid #eef2ff;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+            transition: all 0.2s;
+        }
+        .notice-card:hover {
+            border-color: #cbd5e1;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.04);
+        }
+        .notice-card h3, .notice-card .card-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+            color: #0f172a;
+            border-left: 4px solid #2563eb;
+            padding-left: 12px;
+        }
+        .original-text, .notice-card p, .notice-card div, .notice-card span, .notice-card li {
+            font-family: 'Inter', system-ui, Arial, sans-serif;
+            font-size: 0.88rem;
+            line-height: 1.55;
+            color: #1f2937;
+        }
+        hr {
+            margin: 1rem 0;
+            border: 0;
+            height: 1px;
+            background: #e2e8f0;
+        }
+        .download-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #eef2ff;
+            padding: 0.35rem 1rem;
+            border-radius: 40px;
+            font-weight: 600;
+            font-size: 0.75rem;
+            text-decoration: none;
+            color: #1e40af;
+            margin-top: 0.5rem;
+            transition: 0.2s;
+        }
+        .download-badge:hover {
+            background: #dbeafe;
+        }
+        .alert-flash {
+            background: #fffbeb;
+            border-left: 5px solid #e11d48;
+        }
+        .section-title-modern {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin: 1.2rem 0 1rem 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        /* right sidebar cards */
+        .sidebar-card-right {
+            background: #f9fbfe;
+            border-radius: 26px;
+            padding: 1.4rem 1.5rem;
+            margin-bottom: 1.8rem;
+            border: 1px solid #eef2ff;
+            transition: 0.15s;
+        }
+        .sidebar-card-right h3 {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #0c4a6e;
+        }
+        .sidebar-card-right a {
+            color: #2563eb;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .dell-grid img {
+            width: 100%;
+            border-radius: 20px;
+            margin-bottom: 12px;
+            border: 1px solid #e2e8f0;
+        }
+        footer {
+            background: #0f172a;
+            color: #94a3b8;
+            padding: 2rem 2rem;
+            text-align: center;
+            border-top: 1px solid #1e293b;
+        }
+        footer a {
+            color: #cbd5e1;
+            text-decoration: none;
+        }
+        .footer-inner {
+            max-width: 1200px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 1rem;
+            font-size: 0.8rem;
+        }
+        .badge-new {
+            background: #dcfce7;
+            color: #15803d;
+            font-size: 0.7rem;
+            border-radius: 40px;
+            padding: 0.2rem 0.7rem;
+            font-weight: 600;
+        }
+                .badge-new {
+            background: #dcfce7;
+            color: #15803d;
+            font-size: 0.7rem;
+            border-radius: 40px;
+            padding: 0.2rem 0.7rem;
+            font-weight: 600;
+        }
+
+        /* ========== INSERT THE NEW ANIMATION CODE HERE ========== */
+        .swiper-slide .slide-content h2,
+        .swiper-slide .slide-content p,
+        .swiper-slide .slide-content ul,
+        .swiper-slide .slide-content .btn-slide {
+            opacity: 0;
+            transform: translateY(-40px);
+            transition: all 0.6s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+        }
+
+        .swiper-slide-active .slide-content h2 {
+            opacity: 1;
+            transform: translateY(0);
+            transition-delay: 0.1s;
+        }
+
+        .swiper-slide-active .slide-content p {
+            opacity: 1;
+            transform: translateY(0);
+            transition-delay: 0.3s;
+        }
+
+        .swiper-slide-active .slide-content ul {
+            opacity: 1;
+            transform: translateY(0);
+            transition-delay: 0.5s;
+        }
+
+        .swiper-slide-active .slide-content .btn-slide {
+            opacity: 1;
+            transform: translateY(0);
+            transition-delay: 0.7s;
+        }
+        /* ========== END ANIMATION CODE ========== */
+    </style>
+</head>
+<body>
+<div class="modern-container">
+    <!-- TOP BAR (First Bar) -->
+    <div class="top-bar">
+        <div class="top-contact">
+            <span><i class="fas fa-phone-alt"></i> +65 6222-3308</span>
+            <span><i class="fas fa-fax"></i> +65 6299-5506</span>
+            <span><i class="fas fa-envelope"></i> sales@clord.com</span>
+            <span><i class="fas fa-building"></i> Kitchener Complex #06-166</span>
+        </div>
+        <!-- <div class="top-actions">
+            <a href="#"><i class="fas fa-headset"></i> Support</a>
+            <a href="downloads.html"><i class="fas fa-download"></i> Downloads</a>
+        </div> -->
+    </div>
+
+    <!-- MAIN NAVIGATION MENU -->
+    <div class="main-nav">
+        <div class="logo-area">
+            <img src="images/clord.gif" alt="Computor Lord" onerror="this.src='https://placehold.co/160x50?text=Computor+Lord'">
+        </div>
+        <div class="menu-toggle" id="mobileMenuToggle">
+            <i class="fas fa-bars"></i>
+        </div>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About Us</a>
+            <!-- <div class="dropdown">
+                <button class="dropbtn">Support <i class="fas fa-chevron-down"></i></button>
+                <div class="dropdown-content">
+                    <a href="highlight.html">Highlights</a>
+                    <a href="getserial.html">Get Activation Key</a>
+                    <a href="downloads.html">Downloads</a>
+                    <a href="forum/">Forum</a>
+                    <a href="technicalsupport.html">Technical Support</a>
+                </div>
+            </div> -->
+            <div class="dropdown">
+                <button class="dropbtn">Useful Links <i class="fas fa-chevron-down"></i></button>
+                <div class="dropdown-content">
+                    <a href="http://www.customs.gov.sg" target="_blank">Singapore Customs</a>
+                    <a href="https://www.enterprisesg.gov.sg/grow-your-business/go-global/international-agreements/free-trade-agreements" target="_blank">Singapore FTA</a>
+                    <a href="http://www.iesingapore.com" target="_blank">IE Singapore</a>
+                    <a href="http://www.ica.gov.sg" target="_blank">Immigration & Checkpoint</a>
+                    <a href="http://www.iras.gov.sg" target="_blank">Inland Revenue Authority</a>
+                    <a href="http://www.psa.com.sg" target="_blank">PSA Corporation</a>
+                    <a href="http://www.changiairport.com.sg" target="_blank">Changi Airport</a>
+                </div>
+            </div>
+            <a href="tradenetsw.html">Services</a>
+            <!-- <div class="dropdown">
+                <button class="dropbtn">Products/Services <i class="fas fa-chevron-down"></i></button>
+                <div class="dropdown-content">
+                   
+                    <a href="tradenetsw.html">TradeNet Software</a>
+                </div>
+            </div> -->
+            <a href="contact.html">Contact Us</a>
+        </div>
+    </div>
+
+    <!-- MODERN SWIPER SLIDER (preserving core messages) -->
+    <div class="hero-slider swiper mySwiper">
+        <div class="swiper-wrapper">
+         <div class="swiper-slide" style="background-image: url('images/slider/s2.jpg'); background-size: cover; background-position: center;">
+    <div class="slide-content">
+        <h2>📋 SINGAPORE CUSTOMS TRADENET FRONT END SOFTWARE</h2>
+        <p><strong>Important Update for TradeNet® Users</strong> – All permit declarations must comply with new regulations effective immediately.</p>
+        <ul style="margin: 0.8rem 0 1rem 1.2rem; font-size: 0.9rem;">
+            <li>Import/Export permits require re-declaration</li>
+            <li>Customs K1/K2 forms must be resubmitted</li>
+            <li>Transshipment permits (K8) validity extended</li>
+        </ul>
+        <a href="#" class="btn-slide"><i class="fas fa-file-alt"></i> Submit Permit Declaration</a>
+    </div>
+</div>
+             <div class="swiper-slide" style="background-image: url('images/slider/s1.png'); background-size: cover; background-position: center;">
+    <div class="slide-content">
+        <h2>📋 PERMIT DECLARATIONS</h2>
+        <p><strong>Important Update for TradeNet® Users</strong> – All permit declarations must comply with new regulations effective immediately.</p>
+        <ul style="margin: 0.8rem 0 1rem 1.2rem; font-size: 0.9rem;">
+            <li>Import/Export permits require re-declaration</li>
+            <li>Customs K1/K2 forms must be resubmitted</li>
+            <li>Transshipment permits (K8) validity extended</li>
+        </ul>
+        <a href="#" class="btn-slide"><i class="fas fa-file-alt"></i> Submit Permit Declaration</a>
+    </div>
+</div>
+        </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+    </div>
+
+    <!-- MAIN 5-7 COLUMN GRID LAYOUT: left side (5fr) + right side (7fr) -->
+    <div class="grid-two-columns">
+        <!-- LEFT COLUMN (5 COLUMN WIDTH) - ALL ORIGINAL MAIN CONTENT -->
+        <div class="left-col-5">
+            <!-- ATTENTION BLOCK (exact original text) -->
+            <div class="notice-card alert-flash">
+                <div class="card-title" style="font-size:1.1rem; font-weight:800;">ATTENTION ALL TRADENET USERS!!</div>
+                <div class="original-text">
+                    <h3 style="color: #FF0000; font-weight: bold; font-size: 16px; margin: 10px 0;">CRIMSONLOGIC WILL BE <u>RENEWING THE MHX  SSL  CERTIFICATE</u> AS THERE IS A CHANGE IN THE CERTIFICATE CHAIN INCLUDING THE ROOT CERTIFICATE AS PART OF ONGOING EFFORTS TO IMPROVE TRADENET ® SERVICES.</h3>
+                    <p style="font-weight: bold; font-size: 16px;"><span style="font-weight: bold">Implementation of new SSL cert:</span> <span style="color: #FF0000; font-weight: bold">12 April 2026</span></p>
+                    <p><a href="download/20260325_01.pdf" target="_blank">Our Ref: 20260325/01</a></p>
+                    <p>Click <a href="download/MHX_ProdTruststore2026.exe" style="font-weight: bold"><u>MHX_ProdTruststore2026.exe</u></a> to update</p>
+                    <hr/>
+                    <h3 style="color:#000; font-weight:bold;"><u>NOTIFICATION OF TARIFF CHANGES</u></h3>
+                    <p>Please be informed that the following duty revision will take effect from 12 February 2026, at 5.00 p.m</p>
+                    <p><strong>Singapore Customs circular No: <a href="https://www.customs.gov.sg/files/news-and-media/Circular_04_2026_Notification_of_Tariff_Changes_2026.pdf" target="_blank">04/2026</a></strong><br/>To Update Click <a href="download/ExciseRate14022026.exe"><u>ExciseRate</u></a></p>
+                    <hr/>
+                    <h3 style="color:#000;">CRIMSONLOGIC WILL BE <u>RENEWING THE MHX SSL CERTIFICATE</u> (rescheduled)</h3>
+                    <p><strong>Implementation of new SSL cert (rescheduled):<br/>04 May 2025</strong></p>
+                    <p><a href="download/20250425_01.pdf" target="_blank">Our Ref: 20250425/01</a> | <a href="download/20250425_02.pdf" target="_blank">20250425/02</a><br/>Click <a href="download/MHX_ProdTruststore2025.exe">MHX_ProdTruststore2025.exe</a> to update</p>
+                    <hr/>
+                    <p><u><strong>IMPLEMENTATION OF REVISED GST RATE OF 9% on 1st Jan 2024</strong></u><br/>Our Ref: <a href="https://drive.google.com/file/d/1Zihvnb9IYJrcJCE2mvAWGnSz05_Y83j-/view?usp=sharing" target="_blank">1st Dec 2023</a><br/>Customs Circular GST 9%: <a href="https://www.customs.gov.sg/files/circular_20_2023%20(ver%201).pdf" target="_blank">20/2023</a></p>
+                    <hr/>
+                    <p><u><strong>IMPLEMENTATION OF REVISED GST RATE OF 8% on 1st Jan 2023</strong></u><br/>Our Ref: <a href="https://docs.google.com/document/d/1FIWtgdmso6JbLAH-6wEu8ME-SUdgJULUEuIC1MDxV1I/edit?usp=sharing" target="_blank">10th Nov 2022</a><br/>Customs Circular GST 8%(ver 2): <a href="https://www.customs.gov.sg/files/Circular_12_2022 (Ver 2).pdf" target="_blank">12/2022</a></p>
+                    <div style="background:#E1E1FF; padding:6px; margin:10px 0;"><span style="color:#FF0000;">For Desktop user only</span></div>
+                    <p><strong>To Update Click <a href="download/iPatch4.1.3.1.exe" target="_blank">iPatch4.1.3.0</a></strong></p>
+                    <hr/>
+                    <span><u>NOTIFICATION OF TARIFF CHANGES</u></span><br/>
+                    <span>Please be informed that the following duty revision will take effect from 14 February 2023, at 5.00 p.m</span><br/>
+                    <span>Singapore Customs circular No: <a href="https://www.customs.gov.sg/files/Notification%20of%20Tariff%20Changes%20(14%20Feb%202023).pdf" target="_blank">03/2023</a></span><br/>
+                    <span><strong>To Update Click <a href="download/ExciseRate14022023.exe" target="_blank">ExciseRate</a></strong></span>
+                    <hr/>
+                    <p><strong>New/Change for HS UOM/Description for HS code 2022</strong><br/>Our Ref: <a href="https://docs.google.com/document/d/1TwcLPz2QAN4Dxz1lKjazSPs-rJ_nAlfb/edit?usp=sharing" target="_blank">22nd Jun 2022</a><br/>New HS code AHTN2022 with effect from 19 June 2022!<br/>Singapore Customs Circular No: <a href="https://www.customs.gov.sg/files/2022-05-18 Circular052022.pdf" target="_blank">05/2022</a><br/><a href="getAhtn2022Update.html" target="_blank"><strong>Click here</strong></a> to update TradeNet4.1v to New HS code 2022 now.<br/><span style="font-size:13px;">(iMobile and Network users are advise to call for installation assistance)</span></p>
+                    <p>Do the changes HS code 2022 affect you? <a href="https://docs.google.com/spreadsheets/d/1mbDHjhoiuRXIEMJNvNRyHXCvOVVIi-SZ/edit?usp=sharing" target="_blank">Click here</a> to download softcopy HS2017 vs HS2022.<br/>Include Useful Tools - <a href="download/WhatsNew4124.jpg" target="_blank">Whats New</a></p>
+                    <hr/>
+                    <p>NOTIFICATION OF CUSTOMS DUTY CHANGES - <a href="https://www.customs.gov.sg/files/Circular_07_2022 (Ver 1).pdf" target="_blank">Circular No: 07/2022</a></p>
+                    <hr/>
+                    <h3>Singapore Customs will be introducing 2 new additional Certificate types in production on 1 Jan 2022: Cert 33 (RCEP) & Cert 34 (Back-to-Back Form RCEP). <a href="download/iPatch4.1.2.8.exe" target="_blank">iPatch4.1.2.8</a></h3>
+                    <hr/>
+                    <p><strong>FORMATION OF THE SINGAPORE FOOD AGENCY (SFA) 1 April 2019</strong> <a href="https://www.ava.gov.sg/sfa" target="_blank">details</a><br/>Updates: <a href="https://drive.google.com/uc?authuser=0&id=1ZcrwPLC_wp_q2s52Q2G4jP_CLNm519nq&export=download" target="_blank">iPatch4.2.1</a> & <a href="https://drive.google.com/uc?authuser=0&id=1eg0ZjagqYnDCEKFjGDQsmtrxQaXFTayB&export=download" target="_blank">HS_PC Code</a></p>
+                    <hr/>
+                    <p><strong>ADVANCE EXPORT DECLARATION (AED)</strong> effective 1 April 2013. Ref: <a href="download/AED_part_one.pdf" target="_blank">20130120/01-Part1</a> <a href="download/AED_part_two.pdf" target="_blank">Part2</a></p>
+                </div>
+            </div>
+            <!-- Circulars Highlights placeholder (preserved) -->
+            <div id="extraCirculars">
+                <div class="section-title-modern"><i class="fas fa-bullhorn"></i> Circulars & Highlights</div>
+                <div class="notice-card"><span>Singapore Customs circular 03/2019, 14/2020, 05/2022, etc. Full compliance details available. For TradeNet SSL upgrades refer to <a href="download/TradeNet2015.pdf">TradeNet2015.pdf</a></span></div>
+            </div>
+        </div>
+
+        <!-- RIGHT COLUMN (7 COLUMN WIDTH) - ORIGINAL SIDEBAR / GUIDES -->
+        <div class="right-col-7">
+            <div class="sidebar-card-right">
+                <h3><i class="fas fa-paperclip"></i> Guide: attach documents for permits Z02/Z06/Z18 (01/12/2022)</h3>
+                <p><strong>A)</strong> Customs Circular no: <a href="https://www.customs.gov.sg/files/Notice%2019_2022%20(Ver%201).pdf" target="_blank">19/2022</a><br/>
+                <strong>B)</strong> <a href="https://drive.google.com/file/d/1FUnhZd_ZmsSFe9zCDqB_qOmzcYXIGdh-/view?usp=share_link" target="_blank">Zip Guide</a> for Supporting documents.<br/>
+                <strong>C)</strong> <a href="https://www.ntp.gov.sg/#/contact-us?query=" target="_blank">Contact NTP</a> for technical enquiries.</p>
+            </div>
+            <div class="sidebar-card-right">
+                <h3><i class="fas fa-key"></i> D.I.Y. Reset 90 days TradeNet Password</h3>
+                <p>1. Goto <a href="https://www.tradenet.gov.sg/tradenet/login.jsp" target="_blank">www.tradenet.gov.sg</a><br/>2. Click "Reset your TradeNet ID password here"<br/>4. Follow email to reset 12-24 characters password (uppercase+lowercase+numeric).<br/>5. Then in TradeNet Frontend software -> Communication/Setup -> Options/View/Edit profile -> Replace with new password.<br/><a href="https://docs.google.com/document/d/1PomXSjbcNovl_hYg2KB3p7DdjTKeIC6F/edit?usp=sharing" target="_blank">Full MHX 90 days password guide</a></p>
+            </div>
+            <div class="sidebar-card-right">
+                <h3><i class="fas fa-undo-alt"></i> D.I.Y. TradeNet Permits Restore (NTP)</h3>
+                <p><a href="https://docs.google.com/document/d/1ICh_nn5Vn6d8H0Gn9YAXbbQ4dcdncq3J/edit?usp=share_link" target="_blank">Permit Restore Guide →</a></p>
+            </div>
+            <div class="sidebar-card-right">
+                <h3><i class="fas fa-file-signature"></i> Letter of Undertaking (LOU) for TradeNet® Unavailability</h3>
+                <p><a href="https://www.customs.gov.sg/files/eservices/Letter-of-undertaking-tradenet.doc" target="_blank">Download template (DOC)</a></p>
+            </div>
+            <div class="sidebar-card-right">
+                <h3><i class="fas fa-shield-hart"></i> New 90 days password security enhancement</h3>
+                <p>Password between 12 and 24 characters, must contain at least one uppercase, one lowercase and one numeric. Special characters allowed. (eg.Aa1234567891)</p>
+            </div>
+            <!-- Dell promotion images exactly as original 
+            <div class="sidebar-card-right dell-grid">
+                <img src="images/Dell_promo.JPG" alt="Dell Promo" onerror="this.src='https://placehold.co/600x200?text=Dell+Promotion'">
+                <a href="http://www.dell.com/content/products/superview.aspx?c=us&l=en&pageoverride=gallery_view1&s=corp&xdb=Z2xvYmFsOnByb2R1Y3RzOnZvc3Ryb2R0OmZsYXNoOnZvc3Ryby0zMzAjcmVnaW9u&modaltype=box" target="_blank">
+                    <img src="images/Vostro330_All_in_one.jpg" style="width:100%; border-radius:18px; margin:12px 0;" alt="Vostro" onerror="this.style.display='none'">
+                </a>
+                <img src="images/index_1.jpg" style="width:100%; border-radius:16px; margin-top:12px;" alt="TradeNet Software">
+                <img src="images/index_2.gif" style="width:100%; border-radius:16px; margin-top:12px;" alt="TradeNet Software">
+                <img src="images/index_3.gif" style="width:100%; border-radius:16px; margin-top:12px;" alt="TradeNet">
+            </div>-->
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-inner">
+            <div>Copyright ©2005 <a href='http://www.clord.com'>www.clord.com</a> All Rights Reserves | <a href='sitemap.xml'>Sitemap</a></div>
+            <div>Blk 809 French Road, Kitchener Complex #06-166 Tel: 6222-3308 Fax: 6299-5506 Email: <a href='mailto:sales@clord.com'>sales@clord.com</a></div>
+        </div>
+        <div style="margin-top:1rem; font-size:0.7rem;"><i class="fas fa-check-circle"></i> TradeNet® is a registered trademark. All updates and circulars as per Singapore Customs.</div>
+    </footer>
+</div>
+
+<script>
+    const toggleBtn = document.getElementById('mobileMenuToggle');
+    const navLinks = document.getElementById('navLinks');
+    if(toggleBtn) {
+        toggleBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('show');
+        });
+    }
+    const swiper = new Swiper('.mySwiper', {
+        loop: true,
+        autoplay: { delay: 10000, disableOnInteraction: false },
+        pagination: { el: '.swiper-pagination', clickable: true },
+        navigation: { nextEl: '.swiper-button-next', prevEl: '.swiper-button-prev' },
+    });
+</script>
+</body>
+</html>

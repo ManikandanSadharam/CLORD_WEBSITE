@@ -1,0 +1,518 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Contact Computor Lord for TradeNet support, software inquiries, and technical assistance. Helpdesk and remote support available."/>
+    <meta name="keywords" content="Contact TradeNet, Computor Lord Support, TradeNet Helpdesk, iTradeConnect Support"/>
+    <title>Contact Us | Computor Lord ITC - TradeNet® Support</title>
+    <!-- Google Fonts + Font Awesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f1f5f9;
+            color: #0f172a;
+            line-height: 1.5;
+        }
+
+        .modern-container {
+           width: 100%;
+    background: #ffffff;
+    box-shadow: 0 25px 50px -12px rgba(0,0,0,0.15);
+        }
+
+        /* ========== TOP BAR ========== */
+        .top-bar {
+            background: #0f172a;
+            color: #e2e8f0;
+            padding: 0.6rem 2.5rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.8rem;
+            gap: 1rem;
+        }
+        .top-contact span {
+            margin-right: 1.5rem;
+            font-weight: 500;
+        }
+        .top-contact i {
+            margin-right: 6px;
+            color: #3b82f6;
+        }
+        .top-actions a {
+            color: #cbd5e1;
+            text-decoration: none;
+            margin-left: 1.3rem;
+            transition: 0.2s;
+            font-weight: 500;
+        }
+        .top-actions a:hover {
+            color: #60a5fa;
+        }
+        @media (max-width: 780px) {
+            .top-bar { flex-direction: column; text-align: center; padding: 0.8rem; }
+            .top-contact span { display: inline-block; margin: 0 0.5rem; }
+        }
+
+        /* ========== MAIN NAVIGATION ========== */
+        .main-nav {
+            background: white;
+            padding: 0.7rem 2.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            border-bottom: 1px solid #e2e8f0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .logo-area img {
+            max-height: 52px;
+            width: auto;
+        }
+        .nav-links {
+            display: flex;
+            gap: 1.8rem;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+        .nav-links a {
+            text-decoration: none;
+            font-weight: 600;
+            color: #1e293b;
+            font-size: 0.9rem;
+            transition: 0.2s;
+            padding: 0.4rem 0;
+            border-bottom: 2px solid transparent;
+        }
+        .nav-links a:hover, .nav-links a.active {
+            color: #2563eb;
+            border-bottom-color: #2563eb;
+        }
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropbtn {
+            background: none;
+            border: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            cursor: pointer;
+            font-family: 'Inter', sans-serif;
+            color: #1e293b;
+            padding: 0.4rem 0;
+        }
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background: white;
+            min-width: 210px;
+            box-shadow: 0 20px 30px -10px rgba(0,0,0,0.1);
+            border-radius: 18px;
+            z-index: 1;
+            padding: 0.6rem 0;
+            top: 34px;
+        }
+        .dropdown-content a {
+            display: block;
+            padding: 0.5rem 1.3rem;
+            font-weight: 500;
+            border: none;
+        }
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+        .menu-toggle {
+            display: none;
+            font-size: 1.6rem;
+            cursor: pointer;
+        }
+        @media (max-width: 950px) {
+            .nav-links { display: none; width: 100%; flex-direction: column; gap: 0.8rem; margin-top: 1rem; }
+            .nav-links.show { display: flex; background: white; padding: 1rem 0; }
+            .menu-toggle { display: block; }
+            .dropdown-content { position: static; box-shadow: none; padding-left: 1rem; background: #f8fafc; border-radius: 16px; margin-top: 5px; }
+        }
+
+        /* ========== PAGE HEADER ========== */
+        .page-header {
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+            padding: 2.5rem 2rem;
+            color: white;
+            text-align: center;
+        }
+        .page-header h1 {
+            font-size: 2.2rem;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            margin-bottom: 0.3rem;
+        }
+        .page-header p {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        /* ========== CONTACT CONTENT - NO EMPTY SPACE ========== */
+        .contact-wrapper {
+            padding: 2rem 2rem;
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.8rem;
+        }
+        @media (max-width: 850px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+            .contact-wrapper {
+                padding: 1.5rem;
+            }
+        }
+
+        /* Contact Cards - compact, no empty margins */
+        .contact-card {
+            background: #ffffff;
+            border-radius: 24px;
+            padding: 1.5rem;
+            border: 1px solid #eef2ff;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+            height: auto;
+        }
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 1.2rem;
+            border-bottom: 2px solid #eef2ff;
+            padding-bottom: 0.8rem;
+        }
+        .card-header i {
+            font-size: 1.6rem;
+            color: #2563eb;
+            background: #eef2ff;
+            padding: 10px;
+            border-radius: 16px;
+        }
+        .card-header h2 {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #0f172a;
+        }
+        .contact-detail {
+            margin: 0.8rem 0;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        .contact-detail i {
+            width: 24px;
+            color: #2563eb;
+            font-size: 1rem;
+        }
+        .contact-detail span, .contact-detail a {
+            font-size: 0.95rem;
+            color: #334155;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .contact-detail a:hover {
+            color: #2563eb;
+            text-decoration: underline;
+        }
+        .badge-light {
+            background: #eef2ff;
+            padding: 0.2rem 0.7rem;
+            border-radius: 30px;
+            font-size: 0.7rem;
+            font-weight: 600;
+            color: #1e40af;
+            display: inline-block;
+            margin-top: 0.5rem;
+        }
+        .remote-card {
+            background: #f8fafc;
+            border-left: 4px solid #2563eb;
+        }
+        .office-card {
+            background: #fefce8;
+            border: 1px solid #fef9c3;
+        }
+        .office-card .card-header i {
+            background: #fef9c3;
+            color: #ca8a04;
+        }
+        .hours-section {
+            margin-top: 1rem;
+            padding-top: 0.8rem;
+            border-top: 1px dashed #e2e8f0;
+        }
+        .map-block {
+            background: #e2e8f0;
+            border-radius: 18px;
+            padding: 0.8rem;
+            text-align: center;
+            margin-top: 1rem;
+            font-size: 0.8rem;
+            color: #475569;
+        }
+        .btn-anydesk {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: #2563eb;
+            color: white;
+            padding: 0.6rem 1.3rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.85rem;
+            margin-top: 0.8rem;
+            transition: 0.2s;
+        }
+        .btn-anydesk:hover {
+            background: #1d4ed8;
+        }
+        .support-note {
+            background: #f1f5f9;
+            border-radius: 18px;
+            padding: 0.7rem 1rem;
+            margin-top: 0.8rem;
+            font-size: 0.8rem;
+            text-align: center;
+        }
+        .bottom-note {
+            margin-top: 1.8rem;
+            background: #eef2ff;
+            border-radius: 24px;
+            padding: 1rem;
+            text-align: center;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+        footer {
+            background: #0f172a;
+            color: #94a3b8;
+            padding: 1.5rem 2rem;
+            text-align: center;
+            border-top: 1px solid #1e293b;
+        }
+        footer a {
+            color: #cbd5e1;
+            text-decoration: none;
+        }
+        .footer-inner {
+            max-width: 1200px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 1rem;
+            font-size: 0.75rem;
+        }
+        @media (max-width: 550px) {
+            .contact-card { padding: 1.2rem; }
+            .card-header h2 { font-size: 1.1rem; }
+        }
+    </style>
+</head>
+<body>
+<div class="modern-container">
+   <!-- TOP BAR (First Bar) -->
+    <div class="top-bar">
+        <div class="top-contact">
+            <span><i class="fas fa-phone-alt"></i> +65 6222-3308</span>
+            <span><i class="fas fa-fax"></i> +65 6299-5506</span>
+            <span><i class="fas fa-envelope"></i> sales@clord.com</span>
+            <span><i class="fas fa-building"></i> Kitchener Complex #06-166</span>
+        </div>
+        <!-- <div class="top-actions">
+            <a href="#"><i class="fas fa-headset"></i> Support</a>
+            <a href="downloads.html"><i class="fas fa-download"></i> Downloads</a>
+        </div> -->
+    </div>
+
+    <!-- MAIN NAVIGATION MENU -->
+    <div class="main-nav">
+        <div class="logo-area">
+            <img src="images/clord.gif" alt="Computor Lord" onerror="this.src='https://placehold.co/160x50?text=Computor+Lord'">
+        </div>
+        <div class="menu-toggle" id="mobileMenuToggle">
+            <i class="fas fa-bars"></i>
+        </div>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <!-- <div class="dropdown">
+                <button class="dropbtn">Support <i class="fas fa-chevron-down"></i></button>
+                <div class="dropdown-content">
+                    <a href="highlight.html">Highlights</a>
+                    <a href="getserial.html">Get Activation Key</a>
+                    <a href="downloads.html">Downloads</a>
+                    <a href="forum/">Forum</a>
+                    <a href="technicalsupport.html">Technical Support</a>
+                </div>
+            </div> -->
+            <div class="dropdown">
+                <button class="dropbtn">Useful Links <i class="fas fa-chevron-down"></i></button>
+                <div class="dropdown-content">
+                    <a href="http://www.customs.gov.sg" target="_blank">Singapore Customs</a>
+                    <a href="https://www.enterprisesg.gov.sg/grow-your-business/go-global/international-agreements/free-trade-agreements" target="_blank">Singapore FTA</a>
+                    <a href="http://www.iesingapore.com" target="_blank">IE Singapore</a>
+                    <a href="http://www.ica.gov.sg" target="_blank">Immigration & Checkpoint</a>
+                    <a href="http://www.iras.gov.sg" target="_blank">Inland Revenue Authority</a>
+                    <a href="http://www.psa.com.sg" target="_blank">PSA Corporation</a>
+                    <a href="http://www.changiairport.com.sg" target="_blank">Changi Airport</a>
+                </div>
+            </div>
+            <a href="tradenetsw.html">Services</a>
+            <!-- <div class="dropdown">
+                <button class="dropbtn">Products/Services <i class="fas fa-chevron-down"></i></button>
+                <div class="dropdown-content">
+                   
+                    <a href="tradenetsw.html">TradeNet Software</a>
+                </div>
+            </div> -->
+            <a href="contact.html" class="active">Contact Us</a>
+        </div>
+    </div>
+
+    <!-- PAGE HEADER -->
+    <div class="page-header">
+        <h1>Contact Us</h1>
+        <p>Reach out for TradeNet® support, sales inquiries, or technical assistance</p>
+    </div>
+
+    <!-- CONTENT GRID - PERFECTLY ALIGNED, NO EMPTY GAPS -->
+    <div class="contact-wrapper">
+        <div class="contact-grid">
+            <!-- LEFT COLUMN -->
+            <div>
+                <!-- TradeNet & Related Matter -->
+                <div class="contact-card">
+                    <div class="card-header">
+                        <i class="fas fa-exchange-alt"></i>
+                        <h2>TradeNet & Related Matter</h2>
+                    </div>
+                    <div class="contact-detail">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>Tel: 6222 3308 (5 Lines)</span>
+                    </div>
+                    <div class="contact-detail">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:helpdesk@clord.com">helpdesk@clord.com</a>
+                    </div>
+                    <div class="badge-light"><i class="fas fa-clock"></i> Priority Support for TradeNet Users</div>
+                </div>
+
+                <!-- Live Support + AnyDesk -->
+                <div class="contact-card remote-card" style="margin-top: 1.5rem;">
+                    <div class="card-header">
+                        <i class="fas fa-laptop-medical"></i>
+                        <h2>Live Support for TradeNet & Related Matter</h2>
+                    </div>
+                    <p style="color:#334155; font-size:0.9rem;">Download AnyDesk (Remote PC Live Help Tool) from utilities, install and call our helpdesk.</p>
+                    <a href="#" class="btn-anydesk" id="anydeskBtn"><i class="fab fa-teamviewer"></i> Download AnyDesk (Remote Tool)</a>
+                    <div class="support-note">
+                        <i class="fas fa-info-circle"></i> For instant remote assistance, install AnyDesk, then dial our helpline.
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT COLUMN -->
+            <div>
+                <!-- Other Matter Card -->
+                <div class="contact-card">
+                    <div class="card-header">
+                        <i class="fas fa-building"></i>
+                        <h2>Other Matter</h2>
+                    </div>
+                    <div class="contact-detail">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>Tel: 6222 3308 (5 Lines)</span>
+                    </div>
+                    <div class="contact-detail">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:sales@clord.com">sales@clord.com</a>
+                    </div>
+                    <div class="hours-section">
+                        <i class="fas fa-calendar-alt" style="color:#2563eb; margin-right: 6px;"></i>
+                        <strong>Helpdesk service hours:</strong>
+                        <p style="margin-top: 5px;">Mon-Fri (9AM - 5.30PM)<br/>Sat (9AM - 12.30PM)</p>
+                    </div>
+                </div>
+
+                <!-- Office Location -->
+                <div class="contact-card office-card" style="margin-top: 1.5rem;">
+                    <div class="card-header">
+                        <i class="fas fa-map-pin"></i>
+                        <h2>Office Location</h2>
+                    </div>
+                    <div class="contact-detail">
+                        <i class="fas fa-location-dot"></i>
+                        <span>
+                            Blk 809 Kitchener Complex<br/>
+                            French Road, #06-166<br/>
+                            Singapore 200809
+                        </span>
+                    </div>
+                    <div class="map-block">
+                        <i class="fas fa-map-marked-alt" style="margin-right: 6px;"></i> 
+                        Kitchener Complex — Near Lavender MRT
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- BOTTOM NOTE - consolidated, no empty space -->
+        <div class="bottom-note">
+            <i class="fas fa-clock"></i> Helpdesk service is available on Mon-Fri (9AM - 5.30PM), Sat (9AM - 12.30PM)
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-inner">
+            <div>Copyright ©2005 <a href='http://www.clord.com'>www.clord.com</a> All Rights Reserves | <a href='sitemap.xml'>Sitemap</a></div>
+            <div>Blk 809 French Road, Kitchener Complex #06-166 Tel: 6222-3308 Fax: 6299-5506 Email: <a href='mailto:sales@clord.com'>sales@clord.com</a></div>
+        </div>
+    </footer>
+</div>
+
+<script>
+    // Mobile menu toggle
+    const toggleBtn = document.getElementById('mobileMenuToggle');
+    const navLinks = document.getElementById('navLinks');
+    if(toggleBtn) {
+        toggleBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('show');
+        });
+    }
+    // AnyDesk button placeholder
+    const anydeskBtn = document.getElementById('anydeskBtn');
+    if(anydeskBtn) {
+        anydeskBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            alert('AnyDesk remote tool can be downloaded from our Utilities section. Please call +65 6222 3308 for live assistance.');
+        });
+    }
+</script>
+</body>
+</html>
